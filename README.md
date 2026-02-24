@@ -28,7 +28,4 @@ The model consistently delivers strong predictive power, effectively capturing m
 - `scaler_x.pkl` & `scaler_y.pkl`: Preprocessing scalers.
 - `requirements.txt`: Necessary libraries to run the project.
 
-## ⚙️ Setup & Usage
-1. **Clone the repo:**
-   ```bash
-   git clone [https://github.com/YMo-Alotibi/Gold-Prediction-LSTM.git](https://github.com/Mo-Alotibi/Gold-Prediction-LSTM.git)
+
