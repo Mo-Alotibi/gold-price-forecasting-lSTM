@@ -31,4 +31,4 @@ The model consistently delivers strong predictive power, effectively capturing m
 ## ⚙️ Setup & Usage
 1. **Clone the repo:**
    ```bash
-   git clone [https://github.com/YourUsername/Gold-Prediction-LSTM.git](https://github.com/YourUsername/Gold-Prediction-LSTM.git)
+   git clone [https://github.com/YMo-Alotibi/Gold-Prediction-LSTM.git](https://github.com/Mo-Alotibi/Gold-Prediction-LSTM.git)
